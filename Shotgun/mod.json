@@ -1,0 +1,20 @@
+{
+  "Name": "Sawed-off Shotgun",
+  "Author": "psychoRock",
+  "Description": "Adds a sawed-off shotgun to People Playground.",
+  "ModVersion": "1.0",
+  "GameVersion": "1.11+",
+  "ThumbnailPath": "img/Thumbnail.png",
+  "EntryPoint": "ShotgunMod.Mod",
+  "Tags": [
+    "Fun",
+    "Weapons"
+  ],
+  "Scripts": [
+    "src/mod.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null,
+  "AssemblyName": null
+}
